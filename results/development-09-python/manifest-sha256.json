@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-12-14T09:12:54.762274+00:00",
+  "source_d07_manifest_sha256": "f2f42916c06768d54b9ae99d86a0c80c81c5f42cbe692f84c009c05941ea48fe",
+  "source_d08_manifest_sha256": "11816cad04b76c39a88d4f2a790430284db15d2b3872ad4db9d49e0d814b5e72",
+  "files": {
+    "results/development-09-python/analysis-validation.json": "09420a91ebd394351b0b9fcc153f87f6a484ef57a5c9039f27fa48e5dfe73019",
+    "results/development-09-python/charts/U01-correctness.png": "fa21b14d9b2c5eb054d1ee26615b28eccf24d1ee582c69b35fced6cb0301f9b4",
+    "results/development-09-python/charts/U01-correctness.svg": "324fa7c78e0bf24fef84b57dccf9b35a5b1870c274367cb7e78664eb728d2b18",
+    "results/development-09-python/charts/U02-tamper-detection.png": "b9ac9f7fb6019ea52932afd8a835c7b787104b06feebc589bb064836d0159af6",
+    "results/development-09-python/charts/U02-tamper-detection.svg": "79becceea1eadaefa153921327ece97a187481060abd07b0d3ddc52c43734dc8",
+    "results/development-09-python/charts/U03-avalanche.png": "8b39113a9924d94a768bd3fcacbd2d6897aaf0757132839b2ecdff7609374844",
+    "results/development-09-python/charts/U03-avalanche.svg": "386562839552073230fe52729e1864fcc43a0ee0d3c914ab2e938f103474ab2b",
+    "results/development-09-python/charts/U04-entropy.png": "96f7abb9f2f5afb18c2c021e5d41639dd80e325c738d400147dfc712ba75b097",
+    "results/development-09-python/charts/U04-entropy.svg": "92861034895e39e6f17f7ecb2da901d9628212a3d8c0c12fdb1725f2965b2c63",
+    "results/development-09-python/charts/U05-time-payload.png": "75d40b8fdded99abd28e577c6feeb81b483b7ba95474c21aee2ac40f4d9d86e8",
+    "results/development-09-python/charts/U05-time-payload.svg": "249e1bcaadea0018f2a3c10c9205aacd60c7493dc3a18538763614bc5932fac8",
+    "results/development-09-python/charts/U06-throughput-payload.png": "fce60caabe5758c53c9a36bc199adafda1a01f55afcbc9b8d20c0ec7fe737680",
+    "results/development-09-python/charts/U06-throughput-payload.svg": "3a4d297ace7f273af8035ba32c2ed442240a7d5820ab2727d30a4121f55ca33c",
+    "results/development-09-python/charts/U07-hmac-overhead-ms.png": "b7e3f81348b40a946adcedb042a038269ec581949e443364c16379b194f5cb13",
+    "results/development-09-python/charts/U07-hmac-overhead-ms.svg": "2dc031a5bcf45e3a78b3c4df15a30ebdac7c11f07e34519cf2474f4984682469",
+    "results/development-09-python/charts/U09-scalability-records.png": "e6a7fc38cb59fddd51a80fc65cad2c86a1c6b86eafa3ba3565d7360cf650130d",
+    "results/development-09-python/charts/U09-scalability-records.svg": "4259266c0c14a7560dd08693354fa9db897336a6466e2f2cf799a9e4bfa6e385",
+    "results/development-09-python/charts/U10-scalability-payload.png": "e9bb94b3200a65146a17c6b19a841e0adba545dfe743bbf17d96c90cef4dfc2c",
+    "results/development-09-python/charts/U10-scalability-payload.svg": "8a92bd41f21c88ad8accc87eae52e3c5857f7f3ac47b457edeaf854724327fc8",
+    "results/development-09-python/growth-ratios.csv": "5eba44a7f75fed1bcff6d3a7f8e06b9894db573ed6b50a6c2198e4c942b31aa7",
+    "results/development-09-python/hmac-overhead-pairs.csv": "4829ed950965cf7eba8caa58e07d94c674fd8ce0538553f13646189da53cfa6c",
+    "results/development-09-python/hmac-overhead-statistics.csv": "f6c1d089bcfe631aea3047dbe620f57f7d9e440bae07bc94bbaaa8b326682c68",
+    "results/development-09-python/performance-statistics.csv": "fc24588d34cc32cbb7d5a3a9d416f21eb015f3b5311903da4a94ce0441b9ef4f",
+    "results/development-09-python/security-outcomes.csv": "84212be11f9884cca16f6fc8d4f427b148b178d9da27cbd609927f84065302da",
+    "results/development-09-python/security-statistics.csv": "973e241e402a99570ff1485684ca57e734ffcd0c0a419fa0b0027375a920b27b"
+  }
+}

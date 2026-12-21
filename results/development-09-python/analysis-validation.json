@@ -1,0 +1,113 @@
+{
+  "d07_run": "full-20261214-01",
+  "d08_run": "full-20261214-01",
+  "backend": "PyPy Full Manual / algebraic AES S-Box",
+  "d07_aggregate_checksums": [
+    5,
+    5
+  ],
+  "d07_receipt_checksums": [
+    1440,
+    1440
+  ],
+  "d08_aggregate_checksums": [
+    2,
+    2
+  ],
+  "d08_receipt_checksums": [
+    28,
+    28
+  ],
+  "source_sha256_match_between_runs": true,
+  "dataset_sha256_match_between_runs": true,
+  "d07_manifest_sha256": "f2f42916c06768d54b9ae99d86a0c80c81c5f42cbe692f84c009c05941ea48fe",
+  "d08_manifest_sha256": "11816cad04b76c39a88d4f2a790430284db15d2b3872ad4db9d49e0d814b5e72",
+  "d07_runtime": {
+    "backend": "PyPy Full Manual / algebraic AES S-Box",
+    "executable": "D:\\Skripsi-Python\\runtimes\\pypy-stage65c-env\\Scripts\\python.exe",
+    "implementation": "PyPy",
+    "machine": "AMD64",
+    "os": "Windows-11-10.0.26300-SP0",
+    "version": "3.12.15 (332f95ac5277, Dec 03 2026, 10:01:25)\n[PyPy 8.1.1 with MSC v.1941 64 bit (AMD64)]"
+  },
+  "d08_runtime": {
+    "backend": "PyPy Full Manual / algebraic AES S-Box",
+    "executable": "D:\\Skripsi-Python\\runtimes\\pypy-stage65c-env\\Scripts\\python.exe",
+    "implementation": "PyPy",
+    "machine": "AMD64",
+    "os": "Windows-11-10.0.26300-SP0",
+    "version": "3.12.15 (332f95ac5277, Dec 03 2026, 10:01:25)\n[PyPy 8.1.1 with MSC v.1941 64 bit (AMD64)]"
+  },
+  "d08_power_plan": "Power Scheme GUID: 64a64f24-65b9-4b56-befd-5ec1eaced9b3  (Power saver)",
+  "d07_dataset": [
+    {
+      "bytes": 3461652,
+      "header": [
+        "code_module",
+        "code_presentation",
+        "id_student",
+        "gender",
+        "region",
+        "highest_education",
+        "imd_band",
+        "age_band",
+        "num_of_prev_attempts",
+        "studied_credits",
+        "disability",
+        "final_result"
+      ],
+      "records": 32593,
+      "sha256": "7e6f3e474a5eee00639d2a414a6c7e928745823c2d2c2563ca1780145f99b0d6",
+      "table": "studentInfo.csv"
+    },
+    {
+      "bytes": 5690310,
+      "header": [
+        "id_assessment",
+        "id_student",
+        "date_submitted",
+        "is_banked",
+        "score"
+      ],
+      "records": 173912,
+      "sha256": "fd5320786328d05af841ee7dd4b5871b9dada3b9fe9d6a3642b2f42635510a6e",
+      "table": "studentAssessment.csv"
+    },
+    {
+      "bytes": 453836331,
+      "header": [
+        "code_module",
+        "code_presentation",
+        "id_student",
+        "id_site",
+        "date",
+        "sum_click"
+      ],
+      "records": 10655280,
+      "sha256": "52668253d876c5becbcb72185977152700cecab2942aca807fecc3dd54b937f0",
+      "table": "studentVle.csv"
+    }
+  ],
+  "created_utc": "2026-12-14T09:12:54.762274+00:00",
+  "status": "ANALYZED",
+  "d07_correctness": 999150,
+  "d07_tamper": 11400,
+  "d07_avalanche_counts": {
+    "AVALANCHE_KEY": 1200,
+    "AVALANCHE_IV": 1200,
+    "CONTROL_PLAINTEXT": 150
+  },
+  "d07_entropy_estimates": 150,
+  "d07_normal_counter_ranges": 1002150,
+  "d07_normal_counter_overlap": 0,
+  "d07_lab_overlap_pairs": 69,
+  "d08_raw_rows": 18480,
+  "d08_measured_rows": 9240,
+  "d08_trial_sessions": 1680,
+  "d08_cpu_na_measured_rows": 4973,
+  "d08_negative_overhead_pairs": 135,
+  "d08_gc_trial_indicators": 1370,
+  "d08_jit_text_change_trials": 190,
+  "growth_ratio_rows": 20,
+  "chart_count": 9
+}

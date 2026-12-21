@@ -1,0 +1,9 @@
+metric,scope,attempts,successes,success_percent,source
+CORRECTNESS,payload studentVle,150,150,100,results/development-07-python/full-20261214-01/aggregate/correctness.csv
+CORRECTNESS,studentAssessment.csv,333000,333000,100,results/development-07-python/full-20261214-01/aggregate/correctness.csv
+CORRECTNESS,studentInfo.csv,333000,333000,100,results/development-07-python/full-20261214-01/aggregate/correctness.csv
+CORRECTNESS,studentVle.csv,333000,333000,100,results/development-07-python/full-20261214-01/aggregate/correctness.csv
+TAMPER,ciphertext,2850,2850,100,results/development-07-python/full-20261214-01/aggregate/tamper.csv
+TAMPER,encapsulated_key,2850,2850,100,results/development-07-python/full-20261214-01/aggregate/tamper.csv
+TAMPER,iv,2850,2850,100,results/development-07-python/full-20261214-01/aggregate/tamper.csv
+TAMPER,tag,2850,2850,100,results/development-07-python/full-20261214-01/aggregate/tamper.csv

@@ -1,0 +1,206 @@
+{
+  "backend": "PyPy Full Manual / algebraic AES S-Box",
+  "created_utc": "2026-12-14T01:58:01.857453+00:00",
+  "dataset": [
+    {
+      "bytes": 3461652,
+      "header": [
+        "code_module",
+        "code_presentation",
+        "id_student",
+        "gender",
+        "region",
+        "highest_education",
+        "imd_band",
+        "age_band",
+        "num_of_prev_attempts",
+        "studied_credits",
+        "disability",
+        "final_result"
+      ],
+      "records": 32593,
+      "sha256": "7e6f3e474a5eee00639d2a414a6c7e928745823c2d2c2563ca1780145f99b0d6",
+      "table": "studentInfo.csv"
+    },
+    {
+      "bytes": 5690310,
+      "header": [
+        "id_assessment",
+        "id_student",
+        "date_submitted",
+        "is_banked",
+        "score"
+      ],
+      "records": 173912,
+      "sha256": "fd5320786328d05af841ee7dd4b5871b9dada3b9fe9d6a3642b2f42635510a6e",
+      "table": "studentAssessment.csv"
+    },
+    {
+      "bytes": 453836331,
+      "header": [
+        "code_module",
+        "code_presentation",
+        "id_student",
+        "id_site",
+        "date",
+        "sum_click"
+      ],
+      "records": 10655280,
+      "sha256": "52668253d876c5becbcb72185977152700cecab2942aca807fecc3dd54b937f0",
+      "table": "studentVle.csv"
+    }
+  ],
+  "dataset_dir": "C:\\Users\\rifki\\Downloads\\Skripsi\\lms-crypto-research\\data",
+  "dataset_metadata_path": "C:\\Users\\rifki\\Downloads\\Skripsi\\lms-crypto-research\\docs\\development-06\\dataset-metadata.json",
+  "dataset_metadata_sha256": "4aaf593bf3265dce398e3872e0e4120e6ec11cc74e8f606222589060f0be1594",
+  "disk_free_bytes_at_create": 82579845120,
+  "key_fingerprint": "aa11c922c3485e9d285ab32b0a2f6fc15fad8899f654626ae75bef52f6e22ef6",
+  "key_policy": "one RSA-2048 keypair per run; new randomized KEM per session/attempt",
+  "pilot": false,
+  "protocol_id": "D07-PY-A-v1",
+  "protocol_reference_sha256": "d15879ef4dc920b3813069129c32bb526adf72fc650c4f42a7e69f28055c969e",
+  "public_key": {
+    "e": 65537,
+    "n": "19695316583733055753607231107701959815972444943987200952869323278980822865682705124057592978676344484088065123890031531554850529108693579343695332049916873194527846007200957777695144060340406061591834822585968951923947940770666070239204255671744846842096853148343896141644329180417991643770589622112489162266749363539743623963918452973435988174555977092348084963897054323703544028852224733607392191165452378511099143021728146875948802380314117666983943919611050795544660343431723216603894244620429914757295979912466493027188710378039283568043571609477631412244193384977140649451626433993327048668060609838037347214699"
+  },
+  "pyproject_sha256": "bf6801af1e060e6f77cfa531b06558599e2e8922b2ac3282cea95110f2e9e730",
+  "raw_artifact_budget_bytes": 11333220000,
+  "repetitions": 30,
+  "run_id": "full-20261214-01",
+  "runtime": {
+    "backend": "PyPy Full Manual / algebraic AES S-Box",
+    "executable": "D:\\Skripsi-Python\\runtimes\\pypy-stage65c-env\\Scripts\\python.exe",
+    "implementation": "PyPy",
+    "machine": "AMD64",
+    "os": "Windows-11-10.0.26300-SP0",
+    "version": "3.12.15 (332f95ac5277, Dec 03 2026, 10:01:25)\n[PyPy 8.1.1 with MSC v.1941 64 bit (AMD64)]"
+  },
+  "scenario_count": 1440,
+  "scenario_sha256": "eed9629eaefb980ae1bb3dab499cdf4fc4f8f236eeef584e56ea7feb344f2d30",
+  "source": [
+    {
+      "bytes": 79,
+      "path": "src/lms_crypto/__init__.py",
+      "sha256": "2fd63460c861442e5e0fa6a7360c960e19d11a91038cc6996f1bdf72fa24e67f"
+    },
+    {
+      "bytes": 3656,
+      "path": "src/lms_crypto/aes_ctr.py",
+      "sha256": "bc2f760a0e65f850369412ab54bf5d8d05f2acf3f8e68d0dc88f62ffadf42370"
+    },
+    {
+      "bytes": 4947,
+      "path": "src/lms_crypto/aes256.py",
+      "sha256": "7e9e7d1df01ec05d32f06d0a4db37160f8414268182e77683bc4ac7ec02ce437"
+    },
+    {
+      "bytes": 1942,
+      "path": "src/lms_crypto/arithmetic.py",
+      "sha256": "09206d6f4055efbb5b3c386b76cb741430eb380544319cad1ed159835bf56138"
+    },
+    {
+      "bytes": 843,
+      "path": "src/lms_crypto/authentication_encoding.py",
+      "sha256": "acf731dcb5cc5040836f84984e1021c84a1d8f4c58519c21508b1831df8c28b2"
+    },
+    {
+      "bytes": 1330,
+      "path": "src/lms_crypto/hmac_sha256.py",
+      "sha256": "1037f3b8fa419faa2977322e07ace613b4e30f309e3cd92e4dfd3be0f8db314b"
+    },
+    {
+      "bytes": 2459,
+      "path": "src/lms_crypto/hybrid_record.py",
+      "sha256": "8d5ee201b34125f97ed6e78935dbe54c1191133ccaa375d0be922e2eacaf7bfc"
+    },
+    {
+      "bytes": 7147,
+      "path": "src/lms_crypto/hybrid_service.py",
+      "sha256": "e35778d40a637e997974dbd6d3d8d82ec91e59366f1d91b815d72cbf110a49e1"
+    },
+    {
+      "bytes": 705,
+      "path": "src/lms_crypto/integer_encoding.py",
+      "sha256": "254d20acef0ad2d20f67a8144ba71bbeba71f5d1a8b3ce854753780d6b64fe3a"
+    },
+    {
+      "bytes": 4787,
+      "path": "src/lms_crypto/iv_manager.py",
+      "sha256": "4f2f83cbfefa90fc5faa9f296279707d9ed584491bfdf0791af35a2e087d2c26"
+    },
+    {
+      "bytes": 1164,
+      "path": "src/lms_crypto/kdf2.py",
+      "sha256": "7c2ff0a2ca4eefc6df9328cc1d3721e359e6b5717143410a22c6623ca64b9695"
+    },
+    {
+      "bytes": 1661,
+      "path": "src/lms_crypto/key_derivation.py",
+      "sha256": "ae645e746e8de1550553bae63357cc1c85711aa276674edd62acbab6f501a2c7"
+    },
+    {
+      "bytes": 1770,
+      "path": "src/lms_crypto/primality.py",
+      "sha256": "e880430ed0ddb9053144d4f8322c157849073ef62de4f78cdc6c012040e6a0c7"
+    },
+    {
+      "bytes": 3776,
+      "path": "src/lms_crypto/rsa_kem.py",
+      "sha256": "2e73316fe707a6a862aaeefb5f17a3fdcbd27e9cdef785c8732eda9043ef4c32"
+    },
+    {
+      "bytes": 2223,
+      "path": "src/lms_crypto/rsa_keygen.py",
+      "sha256": "5d4c5081be1a31e16faa30da8a6c2cb16d10e9aaaff9c0aa1589ba26a877dfad"
+    },
+    {
+      "bytes": 1828,
+      "path": "src/lms_crypto/rsa_operations.py",
+      "sha256": "be2938c1c5a104c6d7d1d21cb42344a862f28312ef7ba8130aa3c1dc7ded0189"
+    },
+    {
+      "bytes": 4877,
+      "path": "src/lms_crypto/sha256.py",
+      "sha256": "7a71948b3e27558a30391d458e9cb6b331213bfd82f5b6f53ad265902fb8b9cc"
+    }
+  ],
+  "source_baseline_sha256": "4b66bf6012d4975297b096bf5512590f839b4518706be6b7b746d00697070ff9",
+  "tooling": [
+    {
+      "bytes": 74,
+      "path": "tools/d07_security/__init__.py",
+      "sha256": "aa90955082766671ea64ed1662f9fb5e175e27415bffa5fef642181d19dcc1f4"
+    },
+    {
+      "bytes": 5440,
+      "path": "tools/d07_security/dataset.py",
+      "sha256": "220a9a2984d6e7f309b5cf9a0bc3c17f3406627411d07a335096223b5ec6cc98"
+    },
+    {
+      "bytes": 9032,
+      "path": "tools/d07_security/experiment.py",
+      "sha256": "8bda4cefe974b7582dd6059b5de61df8b20a3aaadbadae70f11403bb1534f5df"
+    },
+    {
+      "bytes": 3503,
+      "path": "tools/d07_security/protocol.py",
+      "sha256": "4dc167bbd4b522c2fb889893b613ef78d8b35159cd62a1f4f44c6aa788ec5f7e"
+    },
+    {
+      "bytes": 3864,
+      "path": "tools/d07_security/reliable.py",
+      "sha256": "7912c71912667a7affb92babe9fd03a9a8445fd21e9ba859cc71ef20888aceea"
+    },
+    {
+      "bytes": 22021,
+      "path": "tools/d07_security/runner.py",
+      "sha256": "c56e93b0a30a3317a91286963d67c38cdc7c8896e034ae9bc7e4b706bed5cdf8"
+    },
+    {
+      "bytes": 8388,
+      "path": "tools/d07_security/verification.py",
+      "sha256": "4fcf393ba515fa0ca75df96d682bf838a911242c04596a565cad51c95bfd312d"
+    }
+  ],
+  "vault_path": "D:\\Skripsi-Python\\private-d07-vault\\full-20261214-01.dpapi"
+}

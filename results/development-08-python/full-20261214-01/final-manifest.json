@@ -1,0 +1,46 @@
+{
+  "aggregate": {
+    "paired-overhead.csv": "8c676e6a36ce8833e722c5a6195a8b50989337f6d96bee6ed01a8114646cccb7",
+    "summary.csv": "7eaaf63e763d040e23348f9aa67e5d6b5399dfdf79c53534d74b68c10db418de"
+  },
+  "finalized_utc": "2026-12-14T09:01:13.885438+00:00",
+  "fork_receipts": {
+    "s00-component": "34597de6ab8c166cf1d099df314dc9b460b5fa27304fa5c985eb0b948bfaa86f",
+    "s00-primary": "f924c9e638cff50d3495cac5d570349615b35eb9106d60614e49f054bca4ca0c",
+    "s01-component": "1a0f652117616b4305cd6b32a306327d415d767ec5345e50625abef318768307",
+    "s01-primary": "098f5f57aeb8dc90a2606c506fe11aa34683191a0d9346bb5b815ec41cc35fff",
+    "s02-component": "c10821aa0bbed19105570eca8fda540f1c39f9c6decf2065a2ba87c5724bee56",
+    "s02-primary": "b72d066bffb0e27eded7f21d9429a04bcc5ac7b253fa19e81cb28239d42a1813",
+    "s03-component": "540a0d513211c9b9bca0c9e1c2168192463e22196b9230e81d9c34399af63295",
+    "s03-primary": "908e96e67dfd3c4be7c9a40d2a23087973a28af34d5ed512a8e5b9d575b1d94b",
+    "s04-component": "ec1bb0de337282f2c7ced0bbf7770c4abb552666321cc37702698d020e18fb81",
+    "s04-primary": "8bd32b2a40ee4c68e6cdf0c3075296dbd146ffae1035b2ddcde8e4092e153a5a",
+    "s05-component": "20a3ba422c26211cecf10a0699a3ed70f764b0a8d5524f7c102ba6e845ed5713",
+    "s05-primary": "0f7545399a876c131a0a6be01d320f72ed3febcf40387e8671c815fe37276664",
+    "s06-component": "50deaa3c639ebbf6092c8abc3f2e2196f3cd186e81210e051543a9aa14c9eb32",
+    "s06-primary": "20c620adb756488e4616819da5077508b5e0ac9a4da884d79fd56f8b2c02768a",
+    "s07-component": "69f4847646c000cc402c6001f5132b1ac763798c1f5ee299cb0e6aed053ac7e0",
+    "s07-primary": "cd4a2bf6fe5a5a6b8e4765d346a8082a5838f19469cee00183ec74e7797fe293",
+    "s08-component": "6fb23cde7be54242ccef0ccd50a7435705e5ddf7ecadf44066a146faefcbe8d4",
+    "s08-primary": "10ea39f99bf3d6ea03d8b9ed3f28e2cd62a2e4c0ea35cafd5f981c2fb8ee0ea7",
+    "s09-component": "45f6c6621a3c68490f732728b8eeac7253eba0d89eb3a94adf4f93a05c26c69c",
+    "s09-primary": "92ce053c518454b578b98ac0fae73795eded5ae4c70045bdc7563ee53e82c3fe",
+    "s10-component": "ea8d5fcc5d9e4aced3eb66b17ac2e9accaeebd374b411ec9c56d69a74ea610fc",
+    "s10-primary": "e2c43a8ef387bcf12212c21c100c82c4ab0752b38328a4b45fd5b23e83371a6b",
+    "s11-component": "d5ccf77083c39ee14fc1577d5f625ceab3f3d49d177c69fc8aa57484368eeb5f",
+    "s11-primary": "7525d77f2b3b821c7868a58d335fb5a93a2a0339d9ef4e7c365118e21db2c788",
+    "s12-component": "eb611910bbff439bb196ea6d28bd3c2eb93fa89f10780bf6d4bce5ff534267fd",
+    "s12-primary": "2ade92f08945232a69786364f29b73b42ca282c80bf86e25598f0586717da0a6",
+    "s13-component": "ad9203cda552c09e7737d74f4b8a29f5eaa2cf7363e16fecdbf80a5deb8dadaf",
+    "s13-primary": "1b07ac124e8806716500a755e809eb617bd94bc04607e4b98b63af648b6fea03"
+  },
+  "run_config_sha256": "75576abc229ad458516c7d87b753e1f29f60f65dad64370ec11234c5490957fa",
+  "validation": {
+    "attempts_uncommitted": 0,
+    "correctness": 3360,
+    "forks": 28,
+    "run_id": "full-20261214-01",
+    "status": "VALIDATED_COMPLETE",
+    "target": 28
+  }
+}
